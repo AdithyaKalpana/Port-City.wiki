@@ -16,7 +16,9 @@
 
 **05.Vendor Payroll Output and Reconciliation**
 
-    The outsourced vendor typically takes 1 to 2 days to send the payroll output. The payroll analyst will reconcile the payroll to ensure accuracy.
+    The outsourced vendor typically takes 1 to 2 days to send the payroll output.
+
+ The payroll analyst will reconcile the payroll to ensure accuracy.(This will take another 1 to 2 days.)
 
 **06.Confirmation to Vendor**
 
@@ -24,7 +26,11 @@
 
 **07.Division Head Approval**
 
-    The payroll for each division will be shared with the relevant divisional heads for approval. This will include the Human Resource Management fee and the onboarding fee.
+    The payroll for each division will be shared with the relevant divisional heads for approval. This will include the Human Resource Management fee and the onboarding fee.(will take 1 day)
+
+**08.Final Approval and Sign-Off**
+
+Once the division approves the payroll, the CEO of Port City BPO, the Director of Aitken Spence, the HR Manager of Port City BPO, and the Finance Manager will sign off the salary sheet to authorize payroll processing.
 
 
 
