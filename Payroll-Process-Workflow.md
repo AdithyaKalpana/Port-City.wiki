@@ -18,7 +18,7 @@
 
     The outsourced vendor typically takes 1 to 2 days to send the payroll output.
 
- The payroll analyst will reconcile the payroll to ensure accuracy.(This will take another 1 to 2 days.)
+    The payroll analyst will reconcile the payroll to ensure accuracy.(This will take another 1 to 2 days.)
 
 **06.Confirmation to Vendor**
 
