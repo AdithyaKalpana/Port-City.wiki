@@ -30,7 +30,7 @@
 
 **08.Final Approval and Sign-Off**
 
-Once the division approves the payroll, the CEO of Port City BPO, the Director of Aitken Spence, the HR Manager of Port City BPO, and the Finance Manager will sign off the salary sheet to authorize payroll processing.
+    Once the division approves the payroll, the CEO of Port City BPO, the Director of Aitken Spence, the HR Manager of Port City BPO, and the Finance Manager will sign off the salary sheet to authorize payroll processing.
 
 
 
